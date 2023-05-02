@@ -15,8 +15,7 @@ mindmap
    expression
     expression
     sample
-    sampleProvider1
-    sampleProvider2   
+    sampleProvider
    format
      txt
      csv
@@ -27,5 +26,5 @@ mindmap
      yaml
    parameters
      expressions
-     provider
+     providers
 ```
