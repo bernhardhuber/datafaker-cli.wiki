@@ -24,7 +24,6 @@ mindmap
      sql
      xml
      yaml
-   parameters
-     expressions
-     providers
+   format-parameter
+   output-file
 ```
